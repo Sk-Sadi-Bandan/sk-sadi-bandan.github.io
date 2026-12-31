@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sheikh Sadi Bandan portfolio</title>
+<meta name="claude:search" content="A dark portfolio website with blue accents for a software quality assurance engineer. A large portrait hero leads to skills, work experience, testing projects, publications, education and contact links. Also a QA resume site or CV page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+/* near-black with one bright blue, after the reference: text left, lit portrait fading in on the right */
+:root{color-scheme:dark;--bg:#05070d;--panel:#0d111b;--line:#1f2737;--text:#f4f6fa;--body:#c3c9d4;--muted:#949cab;--blue:#3ea2f8;--pass:#69c98e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--text);font:400 16px/1.65 Inter,system-ui,sans-serif}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{line-height:1.12;text-wrap:balance}
+a{color:var(--blue);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+.top{position:sticky;top:env(safe-area-inset-top,0);z-index:5;background:rgba(5,7,13,.88);backdrop-filter:blur(8px)}
+nav.wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding-top:16px;padding-bottom:16px}
+.brand{display:flex;align-items:center;gap:10px;font-size:23px;font-weight:800;color:var(--text);text-decoration:none}
+nav.wrap{max-width:1280px;flex-wrap:nowrap}
+.menu{min-width:0}
+.topcv{display:flex;flex:none;align-items:center;gap:8px;padding:8px 14px;border:1px solid var(--blue);border-radius:8px;color:var(--blue);text-decoration:none;font-weight:700;font-size:13px}
+.topcv:hover{background:var(--blue);color:var(--bg)}
+@media (max-width:1100px){nav.wrap{flex-wrap:wrap}.menu{order:3;width:100%}}
+.brand i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--blue);color:var(--bg);font-size:18px}
+.menu{display:flex;text-transform:uppercase;gap:6px 15px;max-width:100%;overflow-x:auto;white-space:nowrap}
+.menu a{color:var(--text);text-decoration:none;font-weight:600;font-size:12.5px;padding:2px 0}
+.menu a:hover,.menu a[aria-current]{color:var(--blue)}
+.hero{display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:center;padding-top:48px;padding-bottom:56px}
+.portrait{grid-column:2;grid-row:1;justify-self:center;width:100%;max-width:320px;height:auto}
+.hero .copy{grid-column:1;grid-row:1;min-width:0}
+h1{font-size:clamp(28px,3.2vw,38px);font-weight:800;letter-spacing:-.02em}
+.role{color:var(--blue);font-size:21px;font-weight:700;margin-top:8px}
+.intro{color:var(--body);margin-top:16px;max-width:64ch;font-size:15px}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.btn{min-width:140px;text-align:center;padding:8px 18px;border-radius:7px;border:2px solid var(--blue);color:var(--blue);text-decoration:none;font-weight:700;font-size:14px}
+.btn.main{background:var(--blue);color:var(--bg)}
+.social{display:flex;gap:14px;margin-top:28px;list-style:none}
+.social a{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid var(--blue);font-size:16px;text-decoration:none}
+.social a:hover,.btn:not(.main):hover{background:var(--blue);color:var(--bg)}
+@media (max-width:860px){
+ .hero{grid-template-columns:1fr;gap:12px;padding-top:8px}
+ .portrait{grid-column:1;max-width:240px}
+ .hero .copy{grid-row:2}
+ .btn{min-width:0;flex:1}
+}
+</style>
+<div class="top"><nav class="wrap" aria-label="Sections">
+<a class="brand" href="#home"><i class="fa-solid fa-user-tie" aria-hidden="true"></i>Sadi</a>
+<div class="menu"><a href="#home" aria-current="true">Home</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#activities">Activities</a><a href="#certificates">Certificates</a><a href="#resume">Resume</a><a href="#contact">Contact</a></div>
+<a class="topcv" data-cv href="cv.pdf" download="Sheikh_Sadi_Bandan_CV.pdf"><i class="fa-solid fa-download" aria-hidden="true"></i>Download CV</a>
+</nav></div>
+<header id="home" class="wrap hero">
+<img class="portrait" src="hero.webp" alt="Portrait of Sheikh Sadi Bandan" width="474" height="594">
+<div class="copy">
+<h1>Hi, I'm Sheikh Sadi Bandan</h1>
+<p class="role">SQA Engineer</p>
+<p class="intro">I am an SQA Engineer with more than three years of experience in manual and automation testing of web and mobile apps. I currently work as an Associate QA Engineer at iFarmer Limited, where I test a Supply Chain Finance application and an ERP system, and earlier held QA automation roles at Spectrum Software &amp; Consulting and Quality UP Service. My skills include Selenium, Cypress, Appium, Robot Framework, Postman, JMeter and K6, along with Generative AI, LLM and RAG testing, and AI agents.</p>
+<div class="btns"><a class="btn main" href="#contact">Hire me</a><a class="btn" href="https://github.com/Sk-Sadi-Bandan" target="_blank" rel="noopener">My GitHub</a></div>
+<ul class="social">
+<li><a href="https://github.com/Sk-Sadi-Bandan" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li>
+<li><a href="https://www.linkedin.com/in/sheikhsadibandan" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
+<li><a href="mailto:ssbandan313@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a></li>
+</ul>
+</div>
+</header>
+<style>
+section.wrap{border-top:1px solid var(--line);padding-top:72px;padding-bottom:72px}
+h2{font-size:30px;font-weight:800;margin-bottom:32px;text-transform:uppercase}
+ul.list,ol{list-style:none}
+h3{font-size:20px;font-weight:700}
+.run{background:var(--panel);border:1px solid var(--line);border-radius:10px;font:14px/1.5 "IBM Plex Mono",ui-monospace,monospace}
+.run header,.run footer{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 20px}
+.run header{border-bottom:1px solid var(--line)} .run footer{justify-content:center;text-align:center;border-top:1px solid var(--line);color:var(--muted)}
+.run ul{list-style:none;padding:8px 20px;display:grid;grid-template-columns:1fr 1fr;column-gap:48px}
+.run li{display:grid;grid-template-columns:24px 1fr auto;gap:12px;align-items:start;padding:10px 0}
+.run li>i{color:var(--blue);font-size:17px;text-align:center;margin-top:3px}
+.run li span{display:block;color:var(--muted)}
+.run li b{color:var(--pass);font-weight:500} .run li.wait b{visibility:hidden}
+.job{display:grid;grid-template-columns:200px 1fr;gap:8px 32px;padding-bottom:32px}
+.job time{color:var(--muted);font-variant-numeric:tabular-nums}
+.job p{color:var(--body);margin-top:6px}
+@media (min-width:761px){.job p{text-align:justify}}
+.proj{display:grid;grid-template-columns:1fr 1.7fr .9fr;gap:8px 28px;padding:22px 0;border-top:1px solid var(--line)}
+.proj p{color:var(--body)} .proj small{font-size:14px;color:var(--muted)}
+@media (min-width:761px){.intro,.proj>p:first-of-type{text-align:justify}}
+.links{display:flex;gap:16px;margin-top:8px;font-size:15px;font-weight:600}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.cols h3{margin-bottom:12px}
+.rows li{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 20px;padding:12px 0;border-top:1px solid var(--line)}
+.pubs li{flex-wrap:nowrap} .pubs strong{font-weight:600}
+.rows span{display:block;color:var(--muted);font-size:15px} .rows time{color:var(--muted);font-size:15px;font-variant-numeric:tabular-nums}
+.mail{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center;margin-bottom:20px;font-size:21px;overflow-wrap:anywhere}
+@media (max-width:760px){.job,.proj,.cols,.run ul{grid-template-columns:1fr}}
+</style>
+<section id="skills" class="wrap"><h2>Skills</h2>
+<div class="run">
+<header><span>skills.robot</span></header>
+<ul id="suite"><li><i class="fa-solid fa-globe" aria-hidden="true"></i><div>Web Automation<span>Selenium (Java, Python), Cypress</span></div><b>PASS</b></li><li><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i><div>App Automation<span>Appium, Robot Framework, Python</span></div><b>PASS</b></li><li><i class="fa-solid fa-plug" aria-hidden="true"></i><div>API &amp; Microservices Testing<span>Postman, Swagger, API-first apps</span></div><b>PASS</b></li><li><i class="fa-solid fa-gauge-high" aria-hidden="true"></i><div>Load Testing<span>JMeter, K6</span></div><b>PASS</b></li><li><i class="fa-solid fa-clipboard-check" aria-hidden="true"></i><div>Test Design<span>Test plans, test cases, STLC, SDLC</span></div><b>PASS</b></li><li><i class="fa-solid fa-database" aria-hidden="true"></i><div>Database<span>SQL, PostgreSQL</span></div><b>PASS</b></li><li><i class="fa-solid fa-list-check" aria-hidden="true"></i><div>Project Tracking<span>Jira, GitLab, Azure Boards</span></div><b>PASS</b></li><li><i class="fa-solid fa-code-branch" aria-hidden="true"></i><div>Version Control<span>Git, GitLab, GitHub</span></div><b>PASS</b></li><li><i class="fa-solid fa-brain" aria-hidden="true"></i><div>LLM Fundamentals<span>Tokenization, top-k/top-p, embeddings</span></div><b>PASS</b></li><li><i class="fa-solid fa-sliders" aria-hidden="true"></i><div>Context Engineering<span>Token economics, routing, prompts, memory</span></div><b>PASS</b></li><li><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><div>RAG &amp; Grounding<span>Vector search, custom retrieval, reranking</span></div><b>PASS</b></li><li><i class="fa-solid fa-diagram-project" aria-hidden="true"></i><div>RAG Pipeline Testing<span>Ingestion, retrieval, answer relevance</span></div><b>PASS</b></li><li><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i><div>Generative AI<span>LLM apps, Gemini API, prompt design</span></div><b>PASS</b></li><li><i class="fa-solid fa-robot" aria-hidden="true"></i><div>Agentic AI &amp; AI Agents<span>Multi-step reasoning, tool design, guardrails</span></div><b>PASS</b></li></ul>
+<footer><span id="sum" aria-live="polite">14 tests, 14 passed, 0 failed</span></footer>
+</div>
+</section>
+<section id="experience" class="wrap"><h2>Experience</h2><ol><li class="job"><time>Apr 2025 – present</time><div><h3>Associate QA Engineer</h3><a href="https://ifarmer.asia/" target="_blank" rel="noopener">iFarmer Limited</a><p>I plan and run manual and automated tests (Appium, Robot Framework, Python) for a Supply Chain Finance app and an ERP system, and report defects. AI skills: Generative AI, LLM fundamentals, context engineering and AI agents.</p></div></li><li class="job"><time>Oct 2024 – Apr 2025</time><div><h3>QA Automation Engineer</h3><a href="https://www.spectrum-bd.com/" target="_blank" rel="noopener">Spectrum Software &amp; Consulting Limited</a><p>I tested Supply Chain Finance banking software and its app, writing test plans and cases, running manual and automated tests and improving automation. AI skills: Generative AI, RAG pipeline testing and API-first apps.</p></div></li><li class="job"><time>Jul 2023 – Sep 2024</time><div><h3>Jr. QA &amp; Automation Engineer</h3><a href="https://qups.xyz/" target="_blank" rel="noopener">Quality UP Service (QUPS)</a><p>I designed test plans and test cases, ran manual and automated tests with Cypress and Selenium (Java and Python), logged defects with developers and improved web and app automation across various projects.</p></div></li><li class="job"><time>Jan 2023 – Jun 2023</time><div><h3>Executive IT</h3><a href="https://www.facebook.com/diuesl/" target="_blank" rel="noopener">Embedded System Research Lab, DIU</a><p>I looked after the laboratory website as Executive IT and also handled project management and social media management, helping to keep the lab&#x27;s online presence and its ongoing activities organised and up to date.</p></div></li><li class="job"><time>May 2022 – Dec 2022</time><div><h3>Research Assistant</h3><a href="https://www.facebook.com/diuesl/" target="_blank" rel="noopener">Embedded System Research Lab, DIU</a><p>I worked on project and thesis work as a Research Assistant at the lab, taking part in patent and publication activities and helping to manage the lab&#x27;s projects and theses alongside the other research work.</p></div></li></ol></section>
+<section id="projects" class="wrap"><h2>Projects</h2><ul class="list"><li class="proj"><div><h3>QA Mate</h3><span class="links"><a href="https://qa-mate-ai-assistant-web-applicatio.vercel.app" target="_blank" rel="noopener">Live app</a></span></div><p>An AI assistant for manual QA engineers that writes test cases, bug reports and checklists, reviews screenshots and tracks test runs. A password is needed to use it.</p><p><small>Next.js, React, Gemini API, Cloudflare Workers AI, Vercel</small></p></li><li class="proj"><div><h3>OrangeHRM QA agent</h3></div><p>An in-progress QA agent for the OrangeHRM demo on web and Android, built to check the Login, PIM, Leave and Attendance modules, with Leave as the main test.</p><p><small>Maestro CLI, Android</small></p></li><li class="proj"><div><h3>Trello app automation</h3></div><p>Mobile test automation for the Trello application with Robot Framework and Appium, writing user actions as readable, keyword-driven test cases that can be re-run.</p><p><small>Robot Framework, Appium</small></p></li><li class="proj"><div><h3>Daraz web and app testing</h3></div><p>Test cases and automated tests for the Daraz e-commerce website and mobile app, using Selenium with Java and Python to check how important user flows behave.</p><p><small>Selenium (Java, Python)</small></p></li><li class="proj"><div><h3>Swag Labs web testing</h3></div><p>Test case writing and web automation for the Swag Labs demo store using the Cypress framework, checking the site the way a shopper would move through it.</p><p><small>Cypress</small></p></li><li class="proj"><div><h3>Pickaboo and Shohoz testing</h3></div><p>Quality assurance work on the Pickaboo and Shohoz websites, combining manual testing with automated testing to find problems and confirm expected behaviour.</p><p><small>Manual, automation</small></p></li><li class="proj"><div><h3>API testing</h3></div><p>API testing with Postman against practice services including Swagger, Reqres and HTTPBin, sending requests and checking that the responses are what is expected.</p><p><small>Postman</small></p></li><li class="proj"><div><h3>Rail Bondhu</h3></div><p>A software development project built with HTML, CSS and JavaScript for the interface, PHP for the application logic, and MySQL queries for working with data.</p><p><small>PHP, MySQL, JavaScript, HTML, CSS</small></p></li><li class="proj"><div><h3>CRUD operations with Django</h3></div><p>A Python and Django project where users can create, read, update and delete records, adding items with their descriptions and editing or removing them later.</p><p><small>Python, Django</small></p></li></ul></section>
+<section id="publications" class="wrap"><h2>Publications</h2><ul class="list rows pubs"><li><div><strong>A Deep Learning Approach for Bengali News Headline Categorization</strong><span>14th International Conference on Computing Communication and Networking Technologies (ICCCNT)</span></div><time>2023</time></li><li><div><strong>A Comparative Study for Measuring the Quality of Dhaka City Transportation System: Survey Based</strong><span>International Conference for Advancement in Technology (ICONAT)</span></div><time>2023</time></li><li><div><strong>Enhancing Sentiment Analysis using Machine Learning Predictive Models to Analyze Social Media Reviews on Junk Food</strong><span>13th International Conference on Computing Communication and Networking Technologies (ICCCNT)</span></div><time>2022</time></li><li><div><strong>State of Survey: Advancement of Knowledge Environmental Sustainability in Practicing Administrative Apps</strong><span>13th International Conference on Computing Communication and Networking Technologies (ICCCNT)</span></div><time>2022</time></li></ul></section>
+<section id="education" class="wrap"><h2>Education</h2><ul class="list rows"><li><div><strong>BSc in Computer Science and Engineering</strong><span>Daffodil International University, Dhaka</span></div><time>2020 – 2023</time></li><li><div><strong>Higher Secondary Certificate</strong><span>Hazi Asmat Government College, Bhairab</span></div><time>2017 – 2019</time></li><li><div><strong>Secondary School Certificate</strong><span>Ashuganj Tap Bidyut Kendra High School</span></div><time>2015 – 2017</time></li></ul></section>
+<section id="activities" class="wrap"><h2>Activities</h2><ul class="list rows"><li><div><strong>President</strong><span>DIU Embedded System Research Lab</span></div><time>Oct 2022 – Apr 2023</time></li><li><div><strong>General Secretary</strong><span>DIU Embedded System Research Lab</span></div><time>Mar 2022 – Oct 2022</time></li><li><div><strong>Cadet Lance Corporal</strong><span>Bangladesh National Cadet Corps</span></div><time>Mar 2020 – Jun 2023</time></li><li><div><strong>Executive</strong><span>DIU Robotics Club</span></div><time>Jan 2021 – Feb 2022</time></li></ul></section>
+<section id="certificates" class="wrap"><h2>Certificates</h2><ul class="list cards"><li><i class="fa-solid fa-certificate" aria-hidden="true"></i><div>ISTQB<span>International Software Testing Qualifications Board</span></div></li><li><i class="fa-solid fa-certificate" aria-hidden="true"></i><div>SQA Crash Course<span>Ostad</span></div></li><li><i class="fa-solid fa-certificate" aria-hidden="true"></i><div>SQA: Introduction &amp; Prospects<span>Ostad</span></div></li><li><i class="fa-solid fa-certificate" aria-hidden="true"></i><div>CSE Fundamental<span>Phitron</span></div></li><li><i class="fa-solid fa-certificate" aria-hidden="true"></i><div>Introduction to Data Science<span>Cognitive Class</span></div></li><li><i class="fa-solid fa-certificate" aria-hidden="true"></i><div>Python for Data Science<span>Cognitive Class</span></div></li><li><i class="fa-solid fa-certificate" aria-hidden="true"></i><div>Thinking in Object Oriented Programming<span>Goedu</span></div></li><li><i class="fa-solid fa-certificate" aria-hidden="true"></i><div>C Programming Language<span>IKHWAN Institute</span></div></li><li><i class="fa-solid fa-certificate" aria-hidden="true"></i><div>Communication Skill<span>10 Minute School</span></div></li></ul></section>
+<section id="languages" class="wrap"><h2>Languages</h2><ul class="list cards"><li><i class="fa-solid fa-language" aria-hidden="true"></i><div>Bangla<span>Native</span></div></li><li><i class="fa-solid fa-language" aria-hidden="true"></i><div>English<span>Professional working proficiency</span></div></li><li><i class="fa-solid fa-language" aria-hidden="true"></i><div>Hindi<span>Professional working proficiency</span></div></li></ul></section>
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.cards li{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;background:var(--panel);border:1px solid var(--line);border-radius:10px;font-weight:600}
+.cards i{color:var(--blue);font-size:20px;margin-top:3px}
+.cards span{display:block;color:var(--muted);font-weight:400;font-size:14px}
+#contact{text-align:center}
+#contact h2{margin-bottom:8px}
+.lead{color:var(--body);margin-bottom:32px}
+.contacts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none}
+.contacts li{display:flex;flex-direction:column;align-items:center;gap:8px;padding:28px 16px;background:var(--panel);border:1px solid var(--line);border-radius:12px;min-width:0}
+.contacts li>i{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--blue);color:var(--bg);font-size:22px}
+.contacts strong{font-size:17px}
+.contacts a{font-size:14px;overflow-wrap:anywhere}
+.contacts li:hover{border-color:var(--blue)}
+.mailrow{display:flex;align-items:center;justify-content:center;gap:8px;max-width:100%;min-width:0}
+.mailrow a{min-width:0}
+#copy{flex:none;display:grid;place-items:center;width:30px;height:30px;background:none;border:0;border-radius:6px;color:var(--blue);font-size:16px;cursor:pointer}
+#copy:hover{background:var(--line)}
+#copied{font-size:13px;color:var(--muted);min-height:1em}
+.place{margin-top:24px;color:var(--muted)} .place i{color:var(--blue);margin-right:8px}
+@media (max-width:760px){.contacts,.cards{grid-template-columns:1fr}}
+</style>
+<style>
+.resume{display:grid;grid-template-columns:260px 1fr 360px;gap:36px;align-items:center}
+.photocard{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--panel);line-height:0}
+.photocard img{width:100%;height:auto}
+.photocard::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(5,7,13,.8))}
+.kicker{display:flex;align-items:center;gap:12px;color:var(--blue)!important;font:600 12px/1 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.12em;margin-bottom:16px}
+.kicker::before{content:"";width:28px;height:2px;background:var(--blue)}
+.resume h3{font-size:clamp(30px,3.2vw,40px);font-weight:800;letter-spacing:-.02em;margin-bottom:18px}
+.resume h3 span{display:block;color:#5c6270}
+.resume p{color:var(--body)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+@media (min-width:981px){.resume>div:not(.cvcard)>.tiles{grid-template-columns:1.3fr 1fr}}
+.tile{padding:14px 16px;background:var(--panel);border:1px solid var(--line);border-radius:10px;font-weight:600;font-size:14px;min-width:0}
+.tile span{display:block;color:var(--blue);font-weight:500;font-size:12px;margin-bottom:4px}
+.cvcard{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px;min-width:0}
+.cvcard>i{display:grid;place-items:center;width:56px;height:56px;border-radius:12px;border:1px solid var(--blue);color:var(--blue);font-size:24px;margin-bottom:18px}
+.cvcard strong{display:block;font-size:22px}
+.cvcard .tiles{margin:16px 0 20px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.cvbtns{display:flex;flex-wrap:wrap;gap:12px}
+.cvbtns>*{flex:1;display:flex;justify-content:center;align-items:center;gap:8px;padding:11px 14px;border-radius:10px;border:1px solid var(--blue);font:700 14px Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer;background:none;color:var(--blue);white-space:nowrap}
+.cvbtns button{background:var(--blue);color:var(--bg)}
+#cvnote{font-size:13px;margin-top:10px}
+#cvnote:empty{display:none}
+dialog{width:min(860px,94vw);max-height:92vh;margin:auto;padding:0;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:12px}
+dialog::backdrop{background:rgba(0,0,0,.8)}
+.viewer-bar{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;background:var(--panel);border-bottom:1px solid var(--line)}
+.viewer-bar div{display:flex;gap:10px}
+.viewer-bar button,.viewer-bar a{font:600 13px Inter,system-ui,sans-serif;padding:7px 12px;border-radius:8px;border:1px solid var(--blue);background:none;color:var(--blue);text-decoration:none;cursor:pointer}
+dialog img{display:block;width:100%;height:auto;margin-bottom:8px}
+@media (max-width:980px){.resume{grid-template-columns:1fr}.photocard{width:100%;max-width:260px;margin:0 auto}}
+</style>
+<section id="resume" class="wrap"><h2>Resume</h2>
+<div class="resume">
+<div class="photocard"><img src="resume.jpg" alt="Sheikh Sadi Bandan in a suit" width="474" height="594"></div>
+<div>
+<p class="kicker">CAREER PROFILE</p>
+<h3>A closer look at <span>my experience.</span></h3>
+<p>Explore my professional background, technical skills, education and selected project experience through my professional CV. I am also building a QA agent and growing my AI agent testing skills.</p>
+<div class="tiles"><div class="tile"><span>Focus</span>QA Automation &amp; AI Agents</div><div class="tile"><span>Experience</span>Web, App, API &amp; ERP</div></div>
+</div>
+<div class="cvcard">
+<i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+<strong>Sheikh Sadi Bandan</strong>
+<p>SQA Engineer</p>
+<div class="tiles"><div class="tile"><span>Format</span>PDF</div><div class="tile"><span>Profile</span>Professional CV</div></div>
+<div class="cvbtns"><button type="button" id="viewcv"><i class="fa-solid fa-eye" aria-hidden="true"></i>View Resume</button><a data-cv href="cv.pdf" download="Sheikh_Sadi_Bandan_CV.pdf"><i class="fa-solid fa-download" aria-hidden="true"></i>Download</a></div>
+<p id="cvnote" aria-live="polite"></p>
+</div>
+</div>
+</section>
+<dialog id="viewer" aria-label="Resume preview">
+<div class="viewer-bar"><strong>Resume</strong><div><a data-cv href="cv.pdf" download="Sheikh_Sadi_Bandan_CV.pdf">Download</a><button type="button" id="closecv">Close</button></div></div>
+<img src="cv-1.jpg" alt="CV of Sheikh Sadi Bandan, page 1: profile, experience, education and projects" loading="lazy" width="1240" height="1754">
+<img src="cv-2.jpg" alt="CV page 2: skills, publications, activities, certificates, languages and references" loading="lazy" width="1240" height="1754">
+</dialog>
+<section id="contact" class="wrap"><h2>Get in touch</h2>
+<p class="lead">Building AI products or need QA and test work? Let’s talk about manual and automation testing for web and mobile apps, plus testing LLM features, RAG pipelines and AI agents.</p>
+<ul class="contacts">
+<li><i class="fa-solid fa-envelope" aria-hidden="true"></i><strong>Email</strong><span class="mailrow"><a href="mailto:ssbandan313@gmail.com">ssbandan313@gmail.com</a><button type="button" id="copy" aria-label="Copy email address" title="Copy email address"><i class="fa-regular fa-copy" aria-hidden="true"></i></button></span><span id="copied" aria-live="polite"></span></li>
+<li><i class="fa-brands fa-github" aria-hidden="true"></i><strong>GitHub</strong><a href="https://github.com/Sk-Sadi-Bandan" target="_blank" rel="noopener">github.com/Sk-Sadi-Bandan</a></li>
+<li><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/sheikhsadibandan" target="_blank" rel="noopener">linkedin.com/in/sheikhsadibandan</a></li>
+</ul>
+<p class="place"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>Dhaka, Bangladesh</p>
+</section>
+<script>
+const items=[...document.querySelectorAll('#suite li')],sum=document.getElementById('sum');let timer,ran=false;
+const done=()=>{sum.textContent=items.length+' tests, '+items.length+' passed, 0 failed';};
+function reset(){clearInterval(timer);ran=false;items.forEach(li=>li.classList.add('wait'));sum.textContent='Running...';}
+function run(){if(ran)return;reset();ran=true;let i=0;
+timer=setInterval(()=>{items[i++].classList.remove('wait');if(i===items.length){clearInterval(timer);done();}},220);}
+// run the suite each time the Skills panel scrolls into view
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+reset();
+new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)reset();else if(x.intersectionRatio>=0.25)run();}),{threshold:[0,0.25]}).observe(document.querySelector('.run'));
+}
+const copy=document.getElementById('copy'),copied=document.getElementById('copied'),icon=copy.querySelector('i');
+copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('ssbandan313@gmail.com');icon.className='fa-solid fa-check';copied.textContent='Copied';setTimeout(()=>{icon.className='fa-regular fa-copy';copied.textContent='';},2000);}catch{copied.textContent='Select the address to copy';}});
+// menu highlight by scroll position (observer margins are ignored inside an embedded frame)
+const menu=[...document.querySelectorAll('.menu a')],parts=menu.map(a=>document.getElementById(a.hash.slice(1)));
+function mark(){
+const line=innerHeight*0.35,end=innerHeight+scrollY>=document.documentElement.scrollHeight-4;
+let cur=0;parts.forEach((p,i)=>{if(p.getBoundingClientRect().top<=line)cur=i;});
+if(end)cur=parts.length-1;
+menu.forEach((a,i)=>i===cur?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
+}
+addEventListener('scroll',mark,{passive:true});addEventListener('resize',mark);mark();
+const viewer=document.getElementById('viewer'),cvnote=document.getElementById('cvnote');
+document.getElementById('viewcv').addEventListener('click',()=>viewer.showModal());
+document.getElementById('closecv').addEventListener('click',()=>viewer.close());
+viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close();});
+// Inside claude.ai a plain download link is blocked, so use the downloads capability there; elsewhere the link works as is
+const links=[...document.querySelectorAll('[data-cv]')];
+if(window.claude?.use){
+const ready=window.claude.use('downloads');
+const unavailable=()=>{links.forEach(a=>a.style.display='none');cvnote.textContent='Download is not available in this view. Use View Resume.';};
+ready.then(d=>{if(!d)unavailable();});
+links.forEach(a=>a.addEventListener('click',async e=>{e.preventDefault();
+try{const d=await ready;if(!d)return unavailable();
+const res=await fetch('cv.pdf');if(!res.ok)throw new Error('missing');
+await d.save({filename:'Sheikh_Sadi_Bandan_CV.pdf',data:await res.blob()});}
+catch(err){if(err.code!=='declined')cvnote.textContent='The CV could not be downloaded. Please try again.';}}));
+}
+</script>
+</body>
+</html>
